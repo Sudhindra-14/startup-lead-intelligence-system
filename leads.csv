@@ -1,0 +1,8 @@
+lead_id,company,domain,funding_stage,region,status,score
+1,AlphaTech,AI,Seed,USA,New,60
+2,BioGenX,Biotech,Series A,USA,Contacted,75
+3,GreenGrid,CleanTech,Seed,USA,Follow-up,65
+4,CyberCore,Cybersecurity,Series B,USA,Converted,85
+5,QuantumLeap,Quantum,Pre-seed,USA,New,55
+6,AgriNova,AgriTech,Series A,USA,Follow-up,70
+7,SpaceEdge,SpaceTech,Seed,USA,Contacted,68
