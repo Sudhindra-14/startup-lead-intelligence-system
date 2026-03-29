@@ -45,7 +45,13 @@ Pandas
 ## Output
 
 - Lead distribution across stages  
-- High-value lead identification  
+- High-value lead identification
+
+- ## Future Scope
+
+- Integrate dashboard for visualization  
+- Automate lead updates  
+- Enhance scoring model  
 - Pipeline summary report  
 
 ## Learning Outcome
